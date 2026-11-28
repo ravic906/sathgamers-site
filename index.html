@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sathgamers</title>
+<meta name="description" content="sathgamers makes games. Echo Heist: a stealth game played by sound, for Android.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;500;600&display=swap">
+<style>
+:root { --night:#05070c; --panel:#0c1517; --ink:#eef6f5; --dim:#b9c7c5; --teal:#5fe3d0; --gold:#ffd27a; --line:#1d3a3c;
+  --display:"Bungee","Arial Black",Impact,sans-serif; --body:"Outfit","Segoe UI",system-ui,-apple-system,sans-serif; color-scheme:dark; }
+body { margin:0; background:var(--night); color:var(--ink); font-family:var(--body); font-size:17px; line-height:1.6; }
+.wrap { max-width:44rem; margin:0 auto; padding:3rem max(16px, env(safe-area-inset-right, 0px)) 4rem max(16px, env(safe-area-inset-left, 0px)); }
+.studio { font-family:var(--display); font-size:1rem; letter-spacing:.04em; color:var(--teal); margin:0 0 2.5rem; }
+.game { display:flex; gap:1.4rem; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:1.3rem; flex-wrap:wrap; }
+.game img { width:96px; height:96px; border-radius:22px; flex:none; }
+.game div { min-width:0; flex:1 1 16rem; }
+h1 { font-family:var(--display); font-weight:400; font-size:2rem; margin:0; line-height:1.1; }
+p { color:var(--dim); margin:.4rem 0 .8rem; }
+a { color:var(--gold); }
+a:focus-visible { outline:2px solid var(--teal); outline-offset:3px; }
+.links { display:flex; gap:1.2rem; flex-wrap:wrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="studio">sathgamers</p>
+  <section class="game">
+    <img src="echo-heist/icon.png" alt="Echo Heist icon">
+    <div>
+      <h1>Echo Heist</h1>
+      <p>The guards are invisible. Listen. A stealth game played by sound, with 50 vaults to crack. For Android phones and tablets.</p>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.sathgamers.echoheist">Google Play</a>
+        <a href="echo-heist/privacy/">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
